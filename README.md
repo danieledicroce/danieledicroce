@@ -2,7 +2,7 @@
 
 I'm a Master's student in Cybersecurity Engineering at Politecnico di Torino, with a background in Computer Engineering and Computer Science.
 
-Away from the keyboard, I play competitive volleyball in Serie D.
+Away from the keyboard, I play competitive volleyball.
 
 ## Socials
 

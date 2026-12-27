@@ -6,6 +6,7 @@ Away from the keyboard, I play competitive volleyball.
 
 ## Socials
 
+[![Website](badges/website.svg)](https://danieledicroce.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/danieledicroce/)
 
 ## Tech Stack
